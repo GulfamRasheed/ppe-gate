@@ -1,0 +1,8 @@
+time,decision,helmet_votes_ok,vest_votes_ok
+2026-11-17T08:28:02,STOP - missing helmet,0,0
+2026-11-17T08:28:03,STOP - missing helmet + vest,0,0
+2026-11-17T08:31:30,STOP - missing vest,4,0
+2026-11-17T08:32:46,STOP - missing helmet,0,0
+2026-11-17T08:32:46,STOP - missing helmet + vest,0,0
+2026-11-17T08:33:12,ALLOWED - PPE complete,4,4
+2026-12-28T17:52:07,ALLOWED - PPE complete,4,4
